@@ -1,0 +1,18 @@
+{
+  "name": "jose",
+  "version": "1.0.0",
+  "title": "مكتبة jose للغة APL",
+  "description": "رموز JOSE وJWT. كلمات عربية للغة APL تلف حزمة jose.",
+  "entry": "jose_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-jose"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jose"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jose"
+}
